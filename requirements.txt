@@ -1,0 +1,8 @@
+requests 
+python-dateutil 
+sqlalchemy 
+psycopg2-binary 
+python-dotenv 
+tqdm
+
+pip install requests python-dateutil sqlalchemy psycopg2-binary python-dotenv tqdm
